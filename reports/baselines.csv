@@ -1,0 +1,10 @@
+features,model,micro_f1,macro_f1
+BoW (1-gram),Naive Bayes,0.6964,0.6102
+BoW (1-gram),Logistic Regression,0.7116,0.689
+BoW (1-gram),Linear SVM,0.6613,0.6448
+TF-IDF (1-gram),Naive Bayes,0.455,0.1957
+TF-IDF (1-gram),Logistic Regression,0.7237,0.6934
+TF-IDF (1-gram),Linear SVM,0.7261,0.7082
+TF-IDF (1+2-gram),Naive Bayes,0.2655,0.077
+TF-IDF (1+2-gram),Logistic Regression,0.7482,0.7145
+TF-IDF (1+2-gram),Linear SVM,0.7654,0.7229

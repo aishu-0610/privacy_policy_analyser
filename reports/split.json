@@ -1,0 +1,27 @@
+{
+  "test_policies": [
+    "1017_sci-news.com",
+    "105_amazon.com",
+    "1164_acbj.com",
+    "1205_opensecrets.org",
+    "1206_dcccd.edu",
+    "1264_citizen.org",
+    "144_style.com",
+    "1636_sidearmsports.com",
+    "1673_tulsaworld.com",
+    "1713_latinpost.com",
+    "186_abcnews.com",
+    "228_gawker.com",
+    "456_boardgamegeek.com",
+    "517_kaleidahealth.org",
+    "523_usa.gov",
+    "541_ifsa-butler.org",
+    "627_dairyqueen.com",
+    "641_cbsinteractive.com",
+    "746_kraftrecipes.com",
+    "856_sciencemag.org",
+    "898_uptodate.com",
+    "988_solarviews.com",
+    "98_neworleansonline.com"
+  ]
+}

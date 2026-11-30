@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data: OPP-115 is CC BY-NC, download it yourself (see data/README.md)
+data/raw/
+data/processed/
+
+# Secrets and OS files
+.env
+.DS_Store

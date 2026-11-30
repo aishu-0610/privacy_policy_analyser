@@ -1,0 +1,17 @@
+,precision,recall,f1-score,support
+First Party Collection/Use,0.807,0.776,0.791,210.0
+Third Party Sharing/Collection,0.803,0.803,0.803,183.0
+User Choice/Control,0.851,0.671,0.75,85.0
+"User Access, Edit and Deletion",0.769,0.4,0.526,25.0
+Data Retention,0.5,0.091,0.154,11.0
+Data Security,0.821,0.639,0.719,36.0
+Policy Change,0.944,0.773,0.85,22.0
+Do Not Track,1.0,0.857,0.923,7.0
+International and Specific Audiences,0.915,0.878,0.896,49.0
+Privacy contact information,0.811,0.698,0.75,43.0
+Introductory/Generic,0.58,0.714,0.64,56.0
+Practice not covered,0.286,0.125,0.174,32.0
+micro avg,0.789,0.713,0.749,759.0
+macro avg,0.757,0.619,0.665,759.0
+weighted avg,0.78,0.713,0.738,759.0
+samples avg,0.753,0.745,0.729,759.0

@@ -1,0 +1,38 @@
+{
+  "nb": {
+    "best_params": {
+      "clf__estimator__alpha": 0.01,
+      "vec__min_df": 2,
+      "vec__ngram_range": [
+        1,
+        2
+      ],
+      "vec__sublinear_tf": true
+    },
+    "cv_macro_f1": 0.6692
+  },
+  "lr": {
+    "best_params": {
+      "clf__estimator__C": 20,
+      "vec__min_df": 2,
+      "vec__ngram_range": [
+        1,
+        2
+      ],
+      "vec__sublinear_tf": true
+    },
+    "cv_macro_f1": 0.7396
+  },
+  "svm": {
+    "best_params": {
+      "clf__estimator__C": 0.25,
+      "vec__min_df": 2,
+      "vec__ngram_range": [
+        1,
+        2
+      ],
+      "vec__sublinear_tf": true
+    },
+    "cv_macro_f1": 0.7397
+  }
+}
