@@ -6,7 +6,7 @@ The tool splits the policy into paragraphs, tags every paragraph with one or mor
 
 Built with classic NLP only: text preprocessing, TF-IDF with bigrams, Naive Bayes, logistic regression, linear SVM, hyperparameter tuning and ensembles. Trained on **OPP-115**, 115 real privacy policies labelled paragraph by paragraph by law students.
 
-<!-- Add a screenshot of the app here: ![demo](reports/figures/app_demo.png) -->
+![Privacy Policy Analyzer app](reports/figures/app_demo.webp)
 
 ## 📊 Results
 
